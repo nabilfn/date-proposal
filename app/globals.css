@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fbf7f0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: #3a302c;
+  overflow-x: hidden;
+  transition: background 0.6s ease, color 0.6s ease;
+}
+
+.dark body {
+  --bg: #221b19;
+  color: #f2e7df;
+}
+
+/* Layered romantic background */
+.romantic-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(246, 217, 212, 0.55), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(239, 227, 211, 0.6), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(232, 180, 176, 0.35), transparent 50%),
+    linear-gradient(180deg, #fffdf8 0%, #fbf7f0 60%, #f3e7df 100%);
+}
+
+.dark .romantic-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(201, 138, 134, 0.25), transparent 45%),
+    radial-gradient(circle at 80% 10%, rgba(91, 74, 69, 0.4), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(232, 180, 176, 0.18), transparent 50%),
+    linear-gradient(180deg, #2b2220 0%, #221b19 60%, #1b1513 100%);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 253, 248, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 20px 60px -15px rgba(91, 74, 69, 0.25);
+}
+
+.dark .glass {
+  background: rgba(58, 48, 44, 0.5);
+  border: 1px solid rgba(232, 180, 176, 0.18);
+}
+
+.text-shimmer {
+  background: linear-gradient(90deg, #c98a86, #e8b4b0, #efe3d3, #e8b4b0, #c98a86);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 138, 134, 0.5);
+  border-radius: 9999px;
+}
